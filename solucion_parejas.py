@@ -1,5 +1,5 @@
 import random
-from math import *
+import math
 
 def generarPuntos(numeroPuntos):
     puntos = []
@@ -13,19 +13,18 @@ def generarPuntos(numeroPuntos):
 def pitagoras(puntoA, puntoB):
     x1, y1 = puntoA
     x2, y2 = puntoB
-    
+    distancia = math.sqrt((x1-x2)**2+(y1-y2)**2)
+    return distancia
+
+# Algoritmo Principal
+def algoritmoPareja():
+    pass
     
 def dibujarPlano(x, y):
     pass
     
 def agregarPuntosPlano(plano):
     pass
-
-# Algoritmo Principal
-def algoritmoPareja():
-    pass
-
-
 
 def generarGraficaTiempo():
     pass
